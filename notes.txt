@@ -1,0 +1,2 @@
+# creation of secret to store postgres password
+kubectl create secret generic pgpassword-secret --from-literal PGPASSWORD=password123
